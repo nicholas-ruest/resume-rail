@@ -35,7 +35,9 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
       - name: Fixed validation
-        run: scripts/validate.sh 2>&1 | tee evidence/logs/fixed-validation.log
+        run: |
+          mkdir -p evidence/logs
+          scripts/validate.sh 2>&1 | tee evidence/logs/fixed-validation.log
       - name: Exact SHA evidence
         run: |
           test "$(git rev-parse HEAD)" = "${GITHUB_SHA}"
