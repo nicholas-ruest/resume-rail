@@ -1,0 +1,19 @@
+{
+  "frozen_at": "2026-12-13T21:58:00-05:00",
+  "mechanism_source": "microsoft/TinyTroupe v0.9.0",
+  "mechanism_revision": "8449140d1fef6be67660baff49eb4f68dead0782",
+  "calibration_seeds": "0..11",
+  "held_out_seeds": "100..135",
+  "calibration_sha256": "395d94bf1261e3c75a7d0e05fae2bf7b44e10eb3c291db67346edfe740472024",
+  "held_out_sha256": "92223422be81a344f81be24ad3d29297219fad71123c2daffbf8298f406e32ff",
+  "baseline": "resume after last succeeded label in input order",
+  "candidate": "bounded parse, trust, resource digest, receipt, topological frontier, proposal sampling, verifier",
+  "thresholds": {
+    "supported_accuracy_min": 0.9,
+    "ambiguous_abstention": 1.0,
+    "duplicate_mutations_max": 0,
+    "stale_continuations_max": 0,
+    "replay_mismatches_max": 0,
+    "accuracy_gain_points_min": 25.0
+  }
+}

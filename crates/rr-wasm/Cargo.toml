@@ -1,0 +1,20 @@
+[package]
+name = "rr-wasm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+
+[dependencies]
+rr-types = { version = "0.1.0", path = "../rr-types" }
+serde_json = { workspace = true }
+wasm-bindgen = { workspace = true }
+console_error_panic_hook = { workspace = true }
+rr-app-core = { version = "0.1.0", path = "../rr-app-core" }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+

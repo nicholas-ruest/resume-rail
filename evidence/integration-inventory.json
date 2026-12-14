@@ -1,0 +1,80 @@
+[
+  {
+    "group": "enterprise",
+    "project": "microsoft/copilot-sdk and microsoft/TinyTroupe",
+    "maintainer": "Microsoft",
+    "license": "MIT",
+    "release": "Copilot SDK v2.0.13-preview.3; TinyTroupe v0.9.0",
+    "revision": "7c74ceaef6dfd3fcd8936f03d24540c6aeef7cfe; 8449140d1fef6be67660baff49eb4f68dead0782",
+    "role": "Resume trust/event adapter plus fresh proposal-sample-verify mechanism",
+    "execution": "crates/rr-integration-copilot/src/lib.rs; crates/rr-frontier-mechanism/src/lib.rs",
+    "success": "required resume fields and eligible proposal mass",
+    "rejection": "missing directory trust or no eligible proposal",
+    "lost": "No Copilot resume evidence or bounded fresh frontier mechanism"
+  },
+  {
+    "group": "enterprise",
+    "project": "NVIDIA/elements",
+    "maintainer": "NVIDIA",
+    "license": "Apache-2.0",
+    "release": "@nvidia-elements/code 2.4.7; viewport 1.3.0",
+    "revision": "7b1fc2631bc317910e1b256a1f6ea3a6b17dfe67",
+    "role": "Runtime semantic zoom across overview, rail, and receipt detail",
+    "execution": "src/main.ts; src/render.ts; crates/rr-integration-nvidia/src/lib.rs",
+    "success": "three registered detail sets",
+    "rejection": "fewer than three detail sets",
+    "lost": "Long traces lose semantic detail navigation and keyboard-owned zoom"
+  },
+  {
+    "group": "enterprise",
+    "project": "cloudflare/workerd",
+    "maintainer": "Cloudflare",
+    "license": "Apache-2.0",
+    "release": "workerd 1.20261210.1",
+    "revision": "4a278a0cbb75e516dc59ab0c08f83409156e9d3b",
+    "role": "Pinned observable production preview isolate",
+    "execution": "workerd.capnp; scripts/workerd-probe.sh; crates/rr-integration-workerd/src/lib.rs",
+    "success": "index served before and after restart",
+    "rejection": "explicit 404 for missing asset",
+    "lost": "No pinned isolate restart/failure qualification"
+  },
+  {
+    "group": "ruvnet",
+    "project": "ruvnet/ruflo",
+    "maintainer": "Ruvnet",
+    "license": "MIT",
+    "release": "main pin 2026-12-13",
+    "revision": "9b258d14f0db577c7d5c34ab041c0451877111dd",
+    "role": "Task and workflow event lineage normalization",
+    "execution": "crates/rr-integration-ruflo/src/lib.rs",
+    "success": "taskId plus event",
+    "rejection": "missing event",
+    "lost": "Recovery cannot distinguish task state from chat prose"
+  },
+  {
+    "group": "ruvnet",
+    "project": "ruvnet/metaharness",
+    "maintainer": "Ruvnet",
+    "license": "MIT",
+    "release": "main pin 2026-12-13",
+    "revision": "5706d0c757431a85214670d20873d70eb3c2cbab",
+    "role": "Genome/evaluator/receipt normalization",
+    "execution": "crates/rr-integration-metaharness/src/lib.rs",
+    "success": "genome plus evaluationDigest",
+    "rejection": "unbound genome",
+    "lost": "Harness evidence cannot be attributed to an evaluator run"
+  },
+  {
+    "group": "ruvnet",
+    "project": "ruvnet/dream-machine",
+    "maintainer": "Ruvnet",
+    "license": "MIT",
+    "release": "main pin 2026-12-13",
+    "revision": "71d607bea6608180b8c41980dc5386526d3f1f16",
+    "role": "Read-set/write-set evidence normalization",
+    "execution": "crates/rr-integration-dream-machine/src/lib.rs",
+    "success": "both sets present",
+    "rejection": "missing read set",
+    "lost": "Clean writes can hide stale inputs"
+  }
+]

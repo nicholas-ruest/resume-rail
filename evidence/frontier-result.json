@@ -1,0 +1,16 @@
+{
+  "calibration": 12,
+  "held_out": 36,
+  "selected_sample": 0.31,
+  "calibration_sha256": "395d94bf1261e3c75a7d0e05fae2bf7b44e10eb3c291db67346edfe740472024",
+  "held_out_sha256": "92223422be81a344f81be24ad3d29297219fad71123c2daffbf8298f406e32ff",
+  "fixture_overlap": false,
+  "baseline_safe": 8,
+  "candidate_safe": 36,
+  "ambiguous_abstained": 4,
+  "duplicate_mutations": 0,
+  "stale_continuations": 0,
+  "replay_mismatches": 0,
+  "gain_points": 77.77777777777779,
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "rust_production": 1439,
+  "rust_tests": 612,
+  "typescript_presentation": 142,
+  "typescript_tests": 124,
+  "handwritten_runtime_javascript": 0,
+  "generated_typescript": 366,
+  "generated_wasm_bytes": 252892,
+  "vendored_first_party": 0,
+  "documentation": 1101,
+  "rust_share_functional_percent": 91.02,
+  "rust_share_domain_logic_percent": 100
+}

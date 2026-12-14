@@ -1,0 +1,35 @@
+[package]
+name = "rr-app-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+
+[dependencies]
+rr-types = { version = "0.1.0", path = "../rr-types" }
+serde_json = { workspace = true }
+rr-session-intake = { version = "0.1.0", path = "../rr-session-intake" }
+rr-proposals = { version = "0.1.0", path = "../rr-proposals" }
+rr-realizations = { version = "0.1.0", path = "../rr-realizations" }
+rr-resources = { version = "0.1.0", path = "../rr-resources" }
+rr-receipts = { version = "0.1.0", path = "../rr-receipts" }
+rr-dependency = { version = "0.1.0", path = "../rr-dependency" }
+rr-trust = { version = "0.1.0", path = "../rr-trust" }
+rr-frontier = { version = "0.1.0", path = "../rr-frontier" }
+rr-abstention = { version = "0.1.0", path = "../rr-abstention" }
+rr-handoff = { version = "0.1.0", path = "../rr-handoff" }
+rr-replay = { version = "0.1.0", path = "../rr-replay" }
+rr-provenance = { version = "0.1.0", path = "../rr-provenance" }
+rr-contracts = { version = "0.1.0", path = "../rr-contracts" }
+rr-integration-copilot = { version = "0.1.0", path = "../rr-integration-copilot" }
+rr-integration-nvidia = { version = "0.1.0", path = "../rr-integration-nvidia" }
+rr-integration-workerd = { version = "0.1.0", path = "../rr-integration-workerd" }
+rr-integration-ruflo = { version = "0.1.0", path = "../rr-integration-ruflo" }
+rr-integration-metaharness = { version = "0.1.0", path = "../rr-integration-metaharness" }
+rr-integration-dream-machine = { version = "0.1.0", path = "../rr-integration-dream-machine" }
+rr-frontier-mechanism = { version = "0.1.0", path = "../rr-frontier-mechanism" }
+rr-benchmark = { version = "0.1.0", path = "../rr-benchmark" }
+

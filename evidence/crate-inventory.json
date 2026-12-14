@@ -1,0 +1,218 @@
+[
+  {
+    "name": "rr-types",
+    "responsibility": "Canonical trace, step, receipt, proposal, analysis contracts",
+    "production": true,
+    "interface": "crates/rr-types/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-session-intake",
+    "responsibility": "Bounded JSON parsing and structural validation",
+    "production": true,
+    "interface": "crates/rr-session-intake/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-proposals",
+    "responsibility": "Probability-preserving recovery proposal construction",
+    "production": true,
+    "interface": "crates/rr-proposals/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-realizations",
+    "responsibility": "Observed completion and duplicate-mutation detection",
+    "production": true,
+    "interface": "crates/rr-realizations/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-resources",
+    "responsibility": "Captured/current resource digest drift detection",
+    "production": true,
+    "interface": "crates/rr-resources/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-receipts",
+    "responsibility": "Effect receipt binding and confirmation",
+    "production": true,
+    "interface": "crates/rr-receipts/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-dependency",
+    "responsibility": "Topological ordering and cycle rejection",
+    "production": true,
+    "interface": "crates/rr-dependency/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-trust",
+    "responsibility": "Session-scoped working-directory trust",
+    "production": true,
+    "interface": "crates/rr-trust/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-frontier",
+    "responsibility": "Earliest effect-safe resume frontier",
+    "production": true,
+    "interface": "crates/rr-frontier/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-abstention",
+    "responsibility": "Explicit unsupported-state reasons",
+    "production": true,
+    "interface": "crates/rr-abstention/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-handoff",
+    "responsibility": "Deterministic SHA-256-bound recovery export",
+    "production": true,
+    "interface": "crates/rr-handoff/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-replay",
+    "responsibility": "Canonical deterministic replay serialization",
+    "production": true,
+    "interface": "crates/rr-replay/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-provenance",
+    "responsibility": "Trace plus frontier receipt hashing",
+    "production": true,
+    "interface": "crates/rr-provenance/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-contracts",
+    "responsibility": "Machine-readable limits and state-preservation contract",
+    "production": true,
+    "interface": "crates/rr-contracts/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-copilot",
+    "responsibility": "Copilot SDK resume evidence normalization",
+    "production": true,
+    "interface": "crates/rr-integration-copilot/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-nvidia",
+    "responsibility": "NVIDIA semantic-detail runtime qualification",
+    "production": true,
+    "interface": "crates/rr-integration-nvidia/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-workerd",
+    "responsibility": "workerd restart and explicit-failure qualification",
+    "production": true,
+    "interface": "crates/rr-integration-workerd/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-ruflo",
+    "responsibility": "Ruflo task/event normalization",
+    "production": true,
+    "interface": "crates/rr-integration-ruflo/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-metaharness",
+    "responsibility": "MetaHarness genome/evaluation receipt normalization",
+    "production": true,
+    "interface": "crates/rr-integration-metaharness/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-integration-dream-machine",
+    "responsibility": "Dream Machine read/write set normalization",
+    "production": true,
+    "interface": "crates/rr-integration-dream-machine/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-frontier-mechanism",
+    "responsibility": "TinyTroupe-derived proposal/sample/verify mechanism",
+    "production": true,
+    "interface": "crates/rr-frontier-mechanism/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-benchmark",
+    "responsibility": "Disjoint 12/36 preregistered mechanism evaluation",
+    "production": true,
+    "interface": "crates/rr-benchmark/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-app-core",
+    "responsibility": "Product orchestration and accepted analysis",
+    "production": true,
+    "interface": "crates/rr-app-core/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  },
+  {
+    "name": "rr-wasm",
+    "responsibility": "Browser WASM boundary without semantic fallback",
+    "production": true,
+    "interface": "crates/rr-wasm/src/lib.rs",
+    "tests": "crate unit tests",
+    "executed_by": "scripts/validate.sh",
+    "license": "MIT"
+  }
+]

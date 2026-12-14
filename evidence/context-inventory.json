@@ -1,0 +1,154 @@
+[
+  {
+    "id": "session-intake",
+    "name": "Session Intake",
+    "aggregate": "AcceptedTrace",
+    "events": [
+      "TraceSubmitted",
+      "TraceAccepted",
+      "TraceRejected"
+    ],
+    "crates": [
+      "rr-session-intake",
+      "rr-contracts"
+    ],
+    "invariant": "A trace has one version, unique step identities, and bounded resource counts.",
+    "status": "implemented"
+  },
+  {
+    "id": "proposal-ledger",
+    "name": "Proposal Ledger",
+    "aggregate": "ProposalSet",
+    "events": [
+      "ProposalMassAssigned",
+      "ProposalBecameIneligible"
+    ],
+    "crates": [
+      "rr-proposals",
+      "rr-frontier-mechanism"
+    ],
+    "invariant": "Proposal mass is explicit; only eligible mass is renormalized.",
+    "status": "implemented"
+  },
+  {
+    "id": "realization-evidence",
+    "name": "Realization Evidence",
+    "aggregate": "RealizationRecord",
+    "events": [
+      "StepObserved",
+      "MutationAlreadyRealized"
+    ],
+    "crates": [
+      "rr-realizations"
+    ],
+    "invariant": "A succeeded mutation is never proposed for replay.",
+    "status": "implemented"
+  },
+  {
+    "id": "resource-identity",
+    "name": "Resource Identity",
+    "aggregate": "ResourceSnapshot",
+    "events": [
+      "ResourceCaptured",
+      "ResourceDrifted"
+    ],
+    "crates": [
+      "rr-resources",
+      "rr-provenance"
+    ],
+    "invariant": "Captured and current digests remain separate and identity-stable.",
+    "status": "implemented"
+  },
+  {
+    "id": "effect-receipts",
+    "name": "Effect Receipts",
+    "aggregate": "ReceiptBook",
+    "events": [
+      "ReceiptConfirmed",
+      "ReceiptRejected"
+    ],
+    "crates": [
+      "rr-receipts"
+    ],
+    "invariant": "A receipt binds one step identity and an effect hash.",
+    "status": "implemented"
+  },
+  {
+    "id": "dependency-graph",
+    "name": "Dependency Graph",
+    "aggregate": "ExecutionGraph",
+    "events": [
+      "DependencyLinked",
+      "CycleDetected"
+    ],
+    "crates": [
+      "rr-dependency"
+    ],
+    "invariant": "Every dependency names a known step and the graph is acyclic.",
+    "status": "implemented"
+  },
+  {
+    "id": "trust-scope",
+    "name": "Trust Scope",
+    "aggregate": "DirectoryGrant",
+    "events": [
+      "TrustCaptured",
+      "TrustRevoked"
+    ],
+    "crates": [
+      "rr-trust",
+      "rr-integration-copilot"
+    ],
+    "invariant": "Current work stays inside the session-scoped captured root.",
+    "status": "implemented"
+  },
+  {
+    "id": "recovery-frontier",
+    "name": "Recovery Frontier",
+    "aggregate": "RecoveryDecision",
+    "events": [
+      "FrontierFound",
+      "FrontierUnsupported"
+    ],
+    "crates": [
+      "rr-frontier",
+      "rr-app-core"
+    ],
+    "invariant": "Every predecessor mutation is receipt-confirmed and every required read is current.",
+    "status": "implemented"
+  },
+  {
+    "id": "abstention-handoff",
+    "name": "Abstention and Handoff",
+    "aggregate": "RecoveryHandoff",
+    "events": [
+      "RecoveryAbstained",
+      "HandoffExported"
+    ],
+    "crates": [
+      "rr-abstention",
+      "rr-handoff",
+      "rr-replay"
+    ],
+    "invariant": "Unsupported state produces a reasoned abstention; exports replay deterministically.",
+    "status": "implemented"
+  },
+  {
+    "id": "integration-translation",
+    "name": "Integration Translation",
+    "aggregate": "NormalizedEvidenceSet",
+    "events": [
+      "ProviderEvidenceAccepted",
+      "ProviderEvidenceRejected"
+    ],
+    "crates": [
+      "rr-integration-ruflo",
+      "rr-integration-metaharness",
+      "rr-integration-dream-machine",
+      "rr-integration-nvidia",
+      "rr-integration-workerd"
+    ],
+    "invariant": "External schemas cannot bypass the canonical trace or widen authorization.",
+    "status": "implemented"
+  }
+]

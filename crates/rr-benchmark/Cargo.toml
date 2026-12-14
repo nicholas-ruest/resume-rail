@@ -1,0 +1,21 @@
+[package]
+name = "rr-benchmark"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+
+[dependencies]
+rr-types = { version = "0.1.0", path = "../rr-types" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rr-frontier-mechanism = { version = "0.1.0", path = "../rr-frontier-mechanism" }
+rr-frontier = { version = "0.1.0", path = "../rr-frontier" }
+rr-session-intake = { version = "0.1.0", path = "../rr-session-intake" }
+rr-proposals = { version = "0.1.0", path = "../rr-proposals" }
+rr-trust = { version = "0.1.0", path = "../rr-trust" }
+sha2 = { workspace = true }
+

@@ -1,0 +1,11 @@
+/target/
+/node_modules/
+/dist/
+/pkg/
+/test-results/
+/evidence/playwright-report/
+/evidence/logs/
+/evidence/validation-summary.json
+/.DS_Store
+*.log
+
