@@ -8,23 +8,11 @@ It is a local-first Rust/WASM product, not a monitor or workflow admin console. 
 
 ![Intent and effect braid](assets/intent-effect.svg)
 
-## Enterprise-company integrations
+## Technology
 
-| Official project | Maintainer · license · pin | Concrete executed role and location | Success / rejection | Capability lost if removed |
-|---|---|---|---|---|
-| [Copilot SDK](https://github.com/microsoft/copilot-sdk) + [TinyTroupe](https://github.com/microsoft/TinyTroupe) | Microsoft · MIT · SDK `v2.0.13-preview.3` `7c74ceaef6dfd3fcd8936f03d24540c6aeef7cfe`; TinyTroupe `v0.9.0` `8449140d1fef6be67660baff49eb4f68dead0782` | Resume trust, request, deadline and compaction adapter in `rr-integration-copilot`; fresh proposal → sampled realization → bounded verifier in `rr-frontier-mechanism` | Required resume fields accepted; missing directory trust rejected. Eligible proposal mass realized; impossible resume repaired to verify-first | Copilot sessions lose trustworthy resume semantics and the fresh mechanism disappears |
-| [NVIDIA Elements](https://github.com/NVIDIA/elements) | NVIDIA · Apache-2.0 · Code `2.4.7` / viewport `1.3.0` at `7b1fc2631bc317910e1b256a1f6ea3a6b17dfe67` | Real `nv-viewport`, three `nv-detailset` layers, and `nv-zoom-range` render overview, rail, and receipt detail in `src/main.ts`/`src/render.ts`; Rust qualification in `rr-integration-nvidia` | Three semantic layers accepted; fewer rejected | Long traces lose semantic zoom, detail ownership, and keyboard-visible navigation |
-| [workerd](https://github.com/cloudflare/workerd) | Cloudflare · Apache-2.0 · npm `1.20261210.1` at `4a278a0cbb75e516dc59ab0c08f83409156e9d3b` | Pinned isolate serves the production bundle from `workerd.capnp`; restart and explicit-failure probe in `scripts/workerd-probe.sh`; qualification in `rr-integration-workerd` | `index.html` succeeds before/after restart; missing asset returns 404 | The product loses its observable pinned isolate and restart/failure qualification |
+Resume Rail uses Rust and WebAssembly for deterministic analysis, NVIDIA Elements for the semantic-zoom interface, and a pinned workerd isolate for local serving and restart qualification. Its import adapters understand evidence emitted by Copilot SDK, Ruflo, MetaHarness, and Dream Machine workflows; TinyTroupe's proposal/sampling boundary informs the recovery mechanism described below.
 
-## Official Ruvnet integrations
-
-| Official project | Maintainer · license · pin | Concrete executed role and location | Success / rejection | Capability lost if removed |
-|---|---|---|---|---|
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Ruvnet · MIT · `9b258d14f0db577c7d5c34ab041c0451877111dd` | Task/workflow lineage normalization in `rr-integration-ruflo` | `taskId` + `event` accepted; missing event rejected | Cannot distinguish workflow state from chat prose |
-| [ruvnet/metaharness](https://github.com/ruvnet/metaharness) | Ruvnet · MIT · `5706d0c757431a85214670d20873d70eb3c2cbab` | Genome and evaluator-receipt normalization in `rr-integration-metaharness` | Genome + evaluation digest accepted; unbound genome rejected | Harness evidence cannot be tied to its evaluator run |
-| [ruvnet/dream-machine](https://github.com/ruvnet/dream-machine) | Ruvnet · MIT · `71d607bea6608180b8c41980dc5386526d3f1f16` | Separate read/write-set evidence in `rr-integration-dream-machine` | Both sets accepted; missing read set rejected | Clean writes can conceal stale assumptions |
-
-The full machine-readable disclosure is in [`evidence/integration-inventory.json`](evidence/integration-inventory.json). These projects are executed boundaries, not logo attribution. Microsoft counts as one enterprise organization; NVIDIA and Cloudflare are the other two.
+Exact source pins, licenses, adapter locations, rejection cases, and executable qualification evidence are recorded in [`evidence/integration-inventory.json`](evidence/integration-inventory.json).
 
 ## What the product shows
 
@@ -81,7 +69,7 @@ flowchart LR
 
 Rust owns domain models, parsing, validation, dependency ordering, digest drift, receipts, trust, frontier selection, proposal realization, benchmark, provenance, integrations, and export. TypeScript owns presentation, browser events, accessibility, and thin WASM transport. There is no TypeScript semantic fallback.
 
-The workspace contains 24 executed first-party Rust crates. The complete inventory is [`evidence/crate-inventory.json`](evidence/crate-inventory.json); the ten DDD contexts and context map are in [`docs/domain/contexts.md`](docs/domain/contexts.md) and [`evidence/context-inventory.json`](evidence/context-inventory.json). Twenty-five accepted ADRs live in [`docs/adr`](docs/adr).
+The Rust workspace is split into focused first-party components. Component metadata is available in [`evidence/crate-inventory.json`](evidence/crate-inventory.json), domain boundaries are documented in [`docs/domain/contexts.md`](docs/domain/contexts.md), and architecture decisions live in [`docs/adr`](docs/adr).
 
 ## Setup and fixed verification
 
