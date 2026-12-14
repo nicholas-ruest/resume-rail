@@ -1,5 +1,7 @@
 # 🚉 Resume Rail
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Resume interrupted AI work without replaying mutations or trusting stale inputs.**
 
 Resume Rail is for builders and operators who return to a long Codex, Copilot, Ruflo, or harness session after a crash, timeout, compaction, provider failure, or manual interruption. Import a bounded trace, compare planned actions with observed effects, revalidate every resource the session read, and export the earliest defensible continuation—or an explicit abstention.
@@ -121,5 +123,5 @@ Desktop and mobile captures are produced from the production bundle by the brows
 
 ## License
 
-Resume Rail first-party source, documentation, UI, metadata, and generated release artifacts are MIT licensed. Third-party dependencies retain their own MIT or Apache-2.0 licenses. Copyright © 2026 Nicholas Ruest.
+Resume Rail is licensed under the [MIT License](LICENSE). This covers its first-party source, documentation, UI, metadata, and generated release artifacts. Third-party dependencies retain their original licenses and notices. Copyright © 2026 Nicholas Ruest.
 
