@@ -20,7 +20,7 @@ test("happy path shows effect-safe frontier and real semantic viewport", async (
   await expect(page.getByText("run-tests", { exact: true })).toBeVisible();
   await expect(page.getByText("36/36 correct")).toBeVisible();
   expect(failures).toEqual([]);
-  await page.screenshot({ path: "evidence/screenshots/desktop.png", fullPage: true });
+  await page.screenshot({ path: "evidence/screenshots/desktop.png", fullPage: true, animations: "disabled" });
 });
 
 test("adversarial input is rejected and preserves the accepted session", async ({ page }) => {
@@ -108,6 +108,6 @@ test("mobile workflow remains usable and has no horizontal overflow", async ({ p
   await expect(page.getByRole("heading", { name: /resume the work/i })).toBeVisible();
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(overflow).toBe(0);
-  await page.screenshot({ path: "evidence/screenshots/mobile.png", fullPage: true });
+  await page.screenshot({ path: "evidence/screenshots/mobile.png", fullPage: true, animations: "disabled" });
 });
 
