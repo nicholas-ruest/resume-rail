@@ -106,8 +106,14 @@ test("mobile workflow remains usable and has no horizontal overflow", async ({ p
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("");
   await expect(page.getByRole("heading", { name: /resume the work/i })).toBeVisible();
-  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-  expect(overflow).toBe(0);
+  const overflow = await page.evaluate(() => ({
+    pixels: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    elements: [...document.querySelectorAll("body *")]
+      .filter((element) => element.getBoundingClientRect().right > document.documentElement.clientWidth)
+      .map((element) => `${element.tagName.toLowerCase()}.${element.className}`)
+      .slice(0, 8)
+  }));
+  expect(overflow, `overflowing elements: ${overflow.elements.join(", ")}`).toEqual({ pixels: 0, elements: [] });
   await page.screenshot({ path: "evidence/screenshots/mobile.png", fullPage: true, animations: "disabled" });
 });
 

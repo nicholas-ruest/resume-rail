@@ -2,7 +2,7 @@
   "rust_production": 1439,
   "rust_tests": 612,
   "typescript_presentation": 142,
-  "typescript_tests": 124,
+  "typescript_tests": 130,
   "handwritten_runtime_javascript": 0,
   "generated_typescript": 366,
   "generated_wasm_bytes": 252892,
